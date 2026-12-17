@@ -45,6 +45,7 @@ a:focus{{outline:3px solid #000;outline-offset:2px}}
 <p>ShopRite of Chester, Route 206. Same order every week. Have it delivered on Sunday.</p>
 <div class="how">
 <p><b>How to order</b></p>
+<p>The items below are examples that match this order, picked to make buying easy. A similar item is fine.</p>
 <ol>
 <li>Go to shoprite.com or open the ShopRite app, and choose the Chester store.</li>
 <li>For each item below, tap "Open on ShopRite," or type the product code into the ShopRite search box.</li>

@@ -3,12 +3,14 @@ S="https://www.shoprite.com/product/"
 Q="https://www.shoprite.com/sm/planning/rsid/3000/results?q="
 items=[
 ("Frozen dinners",[
- ("Amy's Country Cheddar Bowl","9.5 oz","2","00042272001620",S+"00042272001620",OFF+"004/227/200/1620/front_en.10.400.jpg","About $6.69. 460 calories, 690 mg sodium."),
- ("Healthy Choice Max Tex Mex Chicken Bowl","14 oz","2","00072655002128",S+"healthy-choice-max-bowl-frozen-meal-tex-mex-chicken-00072655002128",OFF+"007/265/500/2128/front_en.16.400.jpg","About $4.99. 430 calories, 540 mg sodium."),
- ("Amy's Macaroni & Cheese","9 oz","1","00042272000302",S+"00042272000302",OFF+"004/227/200/0302/front_en.7.400.jpg","About $3.99. 450 calories, 680 mg sodium."),
- ("Amy's Mexican Casserole Bowl, Light in Sodium","9.5 oz","1","00042272002658",S+"amys-mexican-casserole-bowls-95-oz-id-00042272002658",OFF+"004/227/200/2658/front_en.5.400.jpg","Make sure the box says Light in Sodium. 370 mg sodium."),
- ("Marie Callender's Chicken Pot Pie","10 oz","1","00021131501112",S+"00021131501112",OFF+"002/113/150/1112/front_en.64.400.jpg","About $3.49. Once a week. It is saltier (960 mg)."),
- ("Bowl & Basket Vanilla & Chocolate Ice Cream Cups","12 cups","1","00041190409389",S+"00041190409389",OFF+"004/119/040/9389/front_en.3.400.jpg","About $4.99."),
+ ("Healthy Choice Max Lemon Herb Chicken","13.75 oz","1","00072655002104",S+"00072655002104",OFF+"007/265/500/2104/front_en.33.400.jpg","Monday. 460 calories, 580 mg sodium, 33 g protein."),
+ ("Healthy Choice Max Chicken Marinara","14 oz","1","00072655008991",S+"healthy-choice-max-chicken-marinara-protein-bowl-14-oz-id-00072655008991",OFF+"007/265/500/8991/front_en.3.400.jpg","Tuesday. 410 calories, 580 mg sodium, 36 g protein. Get the 14 oz Max bowl, not the small 9.25 oz one."),
+ ("Amy's Pesto Tortellini Bowl","9.5 oz","1","00042272001767",S+"amys-bowls-pesto-tortellini-95-oz-id-00042272001767",OFF+"004/227/200/1767/front_en.5.400.jpg","Wednesday. 530 calories, about 600 to 670 mg sodium."),
+ ("Amy's Vegetable Pot Pie","7.5 oz","1","00042272000203",S+"amys-the-original-vegetable-pot-pie-75-oz-id-00042272000203",OFF+"004/227/200/0203/front_en.25.400.jpg","Thursday. 440 calories, 650 mg sodium."),
+ ("Healthy Choice Max Tex Mex Chicken Bowl","14 oz","1","00072655002128",S+"healthy-choice-max-bowl-frozen-meal-tex-mex-chicken-00072655002128",OFF+"007/265/500/2128/front_en.16.400.jpg","Friday. 430 calories, 540 mg sodium, 33 g protein."),
+ ("Saffron Road Chicken Biryani","10 oz","1","00857063002041",S+"saffron-road-indian-recipe-chicken-biryani-10-oz-id-00857063002041",OFF+"085/706/300/2041/front_en.57.400.jpg","Saturday. 420 calories, 490 mg sodium. Mild spices. Check the box: older labels showed more sodium."),
+ ("Amy's Mexican Casserole Bowl, Light in Sodium","9.5 oz","1","00042272002658",S+"amys-mexican-casserole-bowls-95-oz-id-00042272002658",OFF+"004/227/200/2658/front_en.5.400.jpg","Sunday. 370 calories, 370 mg sodium. Make sure the box says Light in Sodium."),
+ ("Bowl & Basket Vanilla & Chocolate Ice Cream Cups","12 cups","1","00041190409389",S+"00041190409389",OFF+"004/119/040/9389/front_en.3.400.jpg","About $4.99. With Tuesday, Thursday, Saturday and Sunday dinners."),
 ]),
 ("Deli",[
  ("Bowl & Basket Egg Salad","16 oz tub","1","00041190474684",S+"bowl-&-basket-specialty-egg-salad-16-oz-id-00041190474684",None,"About $5.99. For Monday and Thursday."),
