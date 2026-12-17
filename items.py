@@ -9,7 +9,7 @@ items=[
  ("Amy's Vegetable Pot Pie","7.5 oz","1","00042272000203",S+"amys-the-original-vegetable-pot-pie-75-oz-id-00042272000203",OFF+"004/227/200/0203/front_en.25.400.jpg","Thursday. 440 calories, 650 mg sodium."),
  ("Healthy Choice Max Tex Mex Chicken Bowl","14 oz","1","00072655002128",S+"healthy-choice-max-bowl-frozen-meal-tex-mex-chicken-00072655002128",OFF+"007/265/500/2128/front_en.16.400.jpg","Friday. 430 calories, 540 mg sodium, 33 g protein."),
  ("Saffron Road Chicken Biryani","10 oz","1","00857063002041",S+"saffron-road-indian-recipe-chicken-biryani-10-oz-id-00857063002041",OFF+"085/706/300/2041/front_en.57.400.jpg","Saturday. 420 calories, 490 mg sodium. Mild spices. Check the box: older labels showed more sodium."),
- ("Amy's Mexican Casserole Bowl, Light in Sodium","9.5 oz","1","00042272002658",S+"amys-mexican-casserole-bowls-95-oz-id-00042272002658",OFF+"004/227/200/2658/front_en.5.400.jpg","Sunday. 370 calories, 370 mg sodium. Make sure the box says Light in Sodium."),
+ ("Amy's Mexican Casserole Bowl, Light in Sodium","9.5 oz","1","00042272002658",S+"amys-mexican-casserole-bowls-95-oz-id-00042272002658",OFF+"004/227/200/2658/front_en.5.400.jpg","Sunday. 370 calories, 370 mg sodium. Make sure the box says Light in Sodium. If ShopRite doesn't have it, get a second Lemon Herb Chicken instead."),
  ("Bowl & Basket Vanilla & Chocolate Ice Cream Cups","12 cups","1","00041190409389",S+"00041190409389",OFF+"004/119/040/9389/front_en.3.400.jpg","About $4.99. With Tuesday, Thursday, Saturday and Sunday dinners."),
 ]),
 ("Deli",[

@@ -1,10 +1,21 @@
-import items, html, os
+import items, html, os, json
+OFF_ONLY={'00042272002658'}
+STOCK={'Bananas':'bananas','Small disposable containers with lids':'containers','Sandwich bags':'bags','Masking tape and a Sharpie marker':'tape','Insulated lunch bag':'lunchbag'}
+CRED=json.load(open('img/credits.json')) if os.path.exists('img/credits.json') else []
 e=html.escape
 rows=[]
 for sec,its in items.items:
     rows.append(f'<h2>{e(sec)}</h2>\n<ul>')
     for n,sz,q,code,url,img,note in its:
-        pic=f'<img src="img/{code}.jpg" alt="{e(n)}" width="110" height="110">' if img else f'<div class="nopic" aria-hidden="true">No photo</div>'
+        fn=code.replace('PLU ','PLU') if code else ''
+        sk=STOCK.get(n)
+        if fn and os.path.exists(f'img/{fn}.jpg'):
+            cap='<p class="cap">Photo not from ShopRite</p>' if fn in OFF_ONLY else ''
+            pic=f'<div class="pic"><img src="img/{fn}.jpg" alt="{e(n)}" width="110" height="110">{cap}</div>'
+        elif sk and os.path.exists(f'img/stock-{sk}.jpg'):
+            pic=f'<div class="pic"><img src="img/stock-{sk}.jpg" alt="Example photo of {e(n.lower())}" width="110" height="110"><p class="cap">Example photo, not from ShopRite</p></div>'
+        else:
+            pic='<div class="pic"><div class="nopic" aria-hidden="true">No photo</div></div>'
         codeline=f'<p>Product code: <span class="code">{e(code)}</span></p>' if code else ''
         size=f' ({e(sz)})' if sz else ''
         notep=f'<p>{e(note)}</p>' if note else ''
@@ -26,7 +37,9 @@ ul>li{{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid #999}}
 ul>li>div{{min-width:0;flex:1}}
 *{{box-sizing:border-box}}
 p,.name{{overflow-wrap:anywhere}}
-li img,.nopic{{width:110px;height:110px;flex:none;object-fit:contain;border:1px solid #999;background:#fff}}
+li img,.nopic{{display:block;width:110px;height:110px;flex:none;object-fit:contain;border:1px solid #999;background:#fff}}
+.pic{{flex:none;width:110px}}
+.cap{{font-size:13px;color:#333;line-height:1.25;margin:4px 0 0}}
 .nopic{{display:flex;align-items:center;justify-content:center;font-size:15px;color:#444;text-align:center}}
 li p{{margin:2px 0}}
 .name{{font-weight:bold}}
@@ -37,7 +50,7 @@ a:focus{{outline:3px solid #000;outline-offset:2px}}
 .how{{background:#f2f2f2;padding:12px 16px;border:1px solid #999}}
 .how ol{{margin:6px 0 0 22px;padding:0}}
 .how li{{margin:4px 0}}
-@media (max-width:480px){{li img,.nopic{{width:84px;height:84px}}body{{font-size:18px}}}}
+@media (max-width:480px){{li img,.nopic{{display:block;width:84px;height:84px}}body{{font-size:18px}}}}
 </style>
 </head>
 <body>
@@ -55,6 +68,7 @@ a:focus{{outline:3px solid #000;outline-offset:2px}}
 </div>
 {chr(10).join(rows)}
 <p style="margin-top:24px;font-size:16px;color:#444">Prices are approximate and change by week.</p>
+<p style="font-size:14px;color:#444">Product photos are from ShopRite unless marked. The Mexican Casserole photo is from Open Food Facts (CC BY-SA). Example photos are from Wikimedia Commons: {"; ".join(e(c) for c in CRED)}.</p>
 </body>
 </html>
 '''

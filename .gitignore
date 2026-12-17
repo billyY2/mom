@@ -1,3 +1,5 @@
-shot.png
+shot*.png
 shot.mjs
 __pycache__/
+srimg/
+qr.svg
