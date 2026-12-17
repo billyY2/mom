@@ -28,7 +28,7 @@ page2=f'''<div class="page2">
 <h2>Ask the SNF before the first order</h2>
 <ol>
   <li>Is there a freezer we can use? Who will heat her dinner?</li>
-  <li>Is she already getting Ensure or a similar shake?</li>
+  <li>We send one chocolate Ensure Plus a day. Is the SNF also giving her one?</li>
   <li>How should we label food, and how long can it stay in their fridge?</li>
 </ol>
 </div>

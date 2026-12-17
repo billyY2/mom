@@ -10,7 +10,9 @@ items=[
  ("Healthy Choice Max Tex Mex Chicken Bowl","14 oz","1","00072655002128",S+"healthy-choice-max-bowl-frozen-meal-tex-mex-chicken-00072655002128",OFF+"007/265/500/2128/front_en.16.400.jpg","Friday. 430 calories, 540 mg sodium, 33 g protein."),
  ("Saffron Road Chicken Biryani","10 oz","1","00857063002041",S+"saffron-road-indian-recipe-chicken-biryani-10-oz-id-00857063002041",OFF+"085/706/300/2041/front_en.57.400.jpg","Saturday. 420 calories, 490 mg sodium. Mild spices. Check the box: older labels showed more sodium."),
  ("Amy's Mexican Casserole Bowl, Light in Sodium","9.5 oz","1","00042272002658",S+"amys-mexican-casserole-bowls-95-oz-id-00042272002658",OFF+"004/227/200/2658/front_en.5.400.jpg","Sunday. 370 calories, 370 mg sodium. Make sure the box says Light in Sodium. If ShopRite doesn't have it, get a second Lemon Herb Chicken instead."),
- ("Bowl & Basket Vanilla & Chocolate Ice Cream Cups","12 cups","1","00041190409389",S+"00041190409389",OFF+"004/119/040/9389/front_en.3.400.jpg","About $4.99. One cup with dinner every night. A pack lasts about 1½ weeks, so skip it in weeks when 5 or more are left."),
+ ("Bowl & Basket Vanilla & Chocolate Ice Cream Cups","12 cups","1","00041190409389",S+"00041190409389",OFF+"004/119/040/9389/front_en.3.400.jpg","About $4.99. Dessert on Monday, Thursday and Sunday. A pack lasts about 4 weeks, so only order when fewer than 3 are left."),
+ ("Kozy Shack Rice Pudding","6 cups, 4 oz each","1","00073491201003",S+"kozy-shack-original-recipe-rice-pudding-6pack-24-oz-id-00073491201003",None,"About $4.69. Dessert on Tuesday and Friday. Keep in the fridge. A pack lasts about 3 weeks, so only order when fewer than 2 are left."),
+ ("Little Debbie Cosmic Brownies","6 brownies","1","00024300041068",S+"little-debbie-chocolate-chip-candy-cosmic-brownies-00024300041068",None,"About $2.59 to $3.19. Dessert on Wednesday and Saturday. No fridge needed. A box lasts about 3 weeks, so only order when fewer than 2 are left."),
 ]),
 ("Deli",[
  ("Bowl & Basket Egg Salad","16 oz tub","1","00041190474684",S+"bowl-&-basket-specialty-egg-salad-16-oz-id-00041190474684",None,"About $5.99. For Monday and Thursday."),
@@ -31,6 +33,9 @@ items=[
 ("Dairy",[
  ("Kozy Shack Chocolate Pudding","6 cups, 4 oz each","1","00073491203007",S+"00073491203007",OFF+"007/349/120/3007/front_en.5.400.jpg","About $4.69."),
  ("Fage Total 2% with Honey Greek Yogurt","5.3 oz cup","3","00689544081302",S+"fage-total-2-milkfat-with-honey-all-natural-lowfat-greek-strained-yogurt-53-oz-id-00689544081302",OFF+"068/954/408/1302/front_en.15.400.jpg","About $1.69 each."),
+]),
+("Afternoon snack",[
+ ("Ensure Plus Nutrition Shake, Milk Chocolate","6 bottles, 8 oz each","2","00070074407029",S+"00070074407029",None,"One a day. 350 calories and 16 g protein each. She needs 7 a week, so 2 packs last a little under 2 weeks. Skip one pack in weeks when 5 or more are left."),
 ]),
 ("Pantry (skip anything we already have)",[
  ("Hellmann's Real Mayonnaise","30 oz","1","00048001213487",S+"00048001213487",OFF+"004/800/121/3487/front_en.105.400.jpg","Regular, not light."),
