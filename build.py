@@ -8,7 +8,7 @@ for sec,its in items.items:
         codeline=f'<p>Product code: <span class="code">{e(code)}</span></p>' if code else ''
         size=f' ({e(sz)})' if sz else ''
         notep=f'<p>{e(note)}</p>' if note else ''
-        rows.append(f'''<li>{pic}<div><p class="name">{e(n)}{size}</p><p class="qty">Buy: {e(q)}</p>{codeline}{notep}<p><a href="{e(url)}">Open on ShopRite</a></p></div></li>''')
+        rows.append(f'''<li>{pic}<div><p class="name">{e(n)}{size}</p><p class="qty">Buy: {e(q)}</p>{codeline}{notep}<p><a href="{e(url)}">{"Open on Amazon" if "amazon.com" in url else "Open on ShopRite"}</a></p></div></li>''')
     rows.append('</ul>')
 page=f'''<!DOCTYPE html>
 <html lang="en">
@@ -53,8 +53,6 @@ a:focus{{outline:3px solid #000;outline-offset:2px}}
 </ol>
 </div>
 {chr(10).join(rows)}
-<h2>Not sold at ShopRite</h2>
-<ul><li><div class="nopic" aria-hidden="true">No photo</div><div><p class="name">Insulated lunch bag</p><p class="qty">Buy: 1 (first order only)</p><p>Buy at Target, Walmart or Amazon.</p></div></li></ul>
 <p style="margin-top:24px;font-size:16px;color:#444">Prices are approximate and change by week.</p>
 </body>
 </html>

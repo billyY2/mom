@@ -43,4 +43,7 @@ items=[
  ("Sandwich bags","","1 box","",Q+"sandwich%20bags",None,""),
  ("Masking tape and a Sharpie marker","","1 each","",Q+"sharpie",None,"For labels."),
 ]),
+ ("From Amazon (first order only)",[
+ ("Insulated lunch bag","","2","",'https://www.amazon.com/dp/B0GKNKBYYB',None,"One carries lunch and the frozen dinner together. The second is a spare while one is being washed."),
+]),
 ]
