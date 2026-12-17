@@ -13,11 +13,12 @@ for sec,its in items.items:
         if 'amazon.com' in url: code='Amazon: '+url.split('/dp/')[1]
         rows.append(f'<tr><td class="c">☐</td><td>{e(nm)}</td><td>{e(q)}</td><td>{e(code)}</td></tr>')
 page2=f'''<div class="page2">
-<h1>ShopRite order</h1>
+<h1>ShopRite order (for Tina and Billy)</h1>
+<p>Tina or Billy places this order every week, for delivery on Sunday.</p>
 <table class="qr"><tr><td style="width:1.2in;border:0;padding:0">{qr}</td><td style="border:0;vertical-align:middle">
 <p><b>See a photo and link for every item:</b> <a href="https://billyy2.github.io/mom/">billyy2.github.io/mom</a></p>
 <p>On a phone: open the camera, point it at the square code as if taking a picture, and tap the link that pops up.</p>
-<p>Store: ShopRite of Chester, Route 206. Deliver to 10 North Gate Road, Mendham, NJ 07945, on Sunday.</p>
+<p>Store: ShopRite of Chester, Route 206. Deliver to 10 North Gate Road, Mendham, NJ 07945.</p>
 </td></tr></table>
 <table>
   <tr><th style="width:16pt"></th><th>Item</th><th style="width:54pt">Buy</th><th style="width:110pt">Product code</th></tr>
