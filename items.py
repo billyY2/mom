@@ -47,7 +47,6 @@ items=[
  ("Vanity Fair Napkins","80 napkins","1","00042000352369",S+"vanity-fair-extra-absorbent-disposable-white-napkins-80-count-id-00042000352369",None,"3 per meal. Buy again every 2 weeks."),
  ("Small disposable containers with lids","","1 pack","",Q+"food%20storage%20containers%20disposable",None,"Any brand, small size, for cut fruit."),
  ("Sandwich bags","","1 box","",Q+"sandwich%20bags",None,""),
- ("Masking tape and a Sharpie marker","","1 each","",Q+"sharpie",None,"For labels."),
 ]),
  
 ]

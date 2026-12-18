@@ -25,12 +25,7 @@ page2=f'''<div class="page2">
   {chr(10).join(rows)}
 </table>
 <p>The items listed are examples that match this order, picked to make buying easy. A similar item is fine. If a dinner is sold out, pick another frozen meal with at least 400 calories and no more than 700 mg of sodium. For anything else, buy the regular version, not "light" or "fat-free."</p>
-<h2>Ask the SNF before the first order</h2>
-<ol>
-  <li>Is there a freezer we can use? Who will heat her dinner?</li>
-  <li>We send one chocolate Ensure Plus a day. Is the SNF also giving her one?</li>
-  <li>How should we label food, and how long can it stay in their fridge?</li>
-</ol>
+
 </div>
 '''
 i=s.index('<div class="page2">'); j=s.index('</body>')
