@@ -45,12 +45,9 @@ items=[
 ("First order only",[
  ("Paperbird Forks, Spoons & Knives","192 pieces","1","00041190068395",S+"paperbird-premium-heavy-duty-clear-forks-spoons-&-knives-192-count-id-00041190068395",None,"About $9.99. Lasts many weeks."),
  ("Vanity Fair Napkins","80 napkins","1","00042000352369",S+"vanity-fair-extra-absorbent-disposable-white-napkins-80-count-id-00042000352369",None,"3 per meal. Buy again every 2 weeks."),
- ("ShopRite Hot & Cold Pack (ice pack)","1 pack","2","00041190265183",S+"shoprite-hot-&-cold-pack-id-00041190265183",None,"About $1.19 each. Keep in the freezer."),
  ("Small disposable containers with lids","","1 pack","",Q+"food%20storage%20containers%20disposable",None,"Any brand, small size, for cut fruit."),
  ("Sandwich bags","","1 box","",Q+"sandwich%20bags",None,""),
  ("Masking tape and a Sharpie marker","","1 each","",Q+"sharpie",None,"For labels."),
 ]),
- ("From Amazon (first order only)",[
- ("Insulated lunch bag","","2","",'https://www.amazon.com/dp/B0GKNKBYYB',None,"One carries lunch and the frozen dinner together. The second is a spare while one is being washed."),
-]),
+ 
 ]
